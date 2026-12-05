@@ -1,0 +1,40 @@
+# Dependencies & build output
+node_modules/
+dist/
+infra/.aws-sam/
+salidas.json
+
+# Deployment-generated config (the committed app-config.json is a "not-configured" placeholder)
+dist/app-config.json
+
+# Local environment & credentials — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+credentials
+samconfig.local.toml
+
+# Test output
+tests/results/
+tests/e2e/screenshots/
+tests/e2e/last_*
+tests/compat/last_*
+tests/visual/last_*
+RESULTADOS_PRUEBAS.md
+/tmp/
+
+# Real content: never commit your own PDFs
+*.pdf
+!tests/fixtures/pdfs/*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc

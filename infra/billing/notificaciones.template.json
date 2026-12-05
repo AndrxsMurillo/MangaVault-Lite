@@ -1,0 +1,10 @@
+[
+  { "Notification": { "NotificationType": "ACTUAL", "ComparisonOperator": "GREATER_THAN", "Threshold": 1, "ThresholdType": "ABSOLUTE_VALUE" },
+    "Subscribers": [ { "SubscriptionType": "EMAIL", "Address": "__CORREO__" } ] },
+  { "Notification": { "NotificationType": "ACTUAL", "ComparisonOperator": "GREATER_THAN", "Threshold": 50, "ThresholdType": "PERCENTAGE" },
+    "Subscribers": [ { "SubscriptionType": "EMAIL", "Address": "__CORREO__" } ] },
+  { "Notification": { "NotificationType": "ACTUAL", "ComparisonOperator": "GREATER_THAN", "Threshold": 100, "ThresholdType": "PERCENTAGE" },
+    "Subscribers": [ { "SubscriptionType": "EMAIL", "Address": "__CORREO__" } ] },
+  { "Notification": { "NotificationType": "FORECASTED", "ComparisonOperator": "GREATER_THAN", "Threshold": 100, "ThresholdType": "PERCENTAGE" },
+    "Subscribers": [ { "SubscriptionType": "EMAIL", "Address": "__CORREO__" } ] }
+]

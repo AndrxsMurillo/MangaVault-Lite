@@ -1,0 +1,28 @@
+# Configuración de AWS SAM para MangaVault Lite — región us-east-1.
+# NO contiene credenciales: la identidad sale del perfil del AWS CLI iniciado con `aws login`.
+# Usar SIEMPRE desde la carpeta infra/:   cd infra ; sam validate --lint ; sam build ; sam deploy
+# El despliegue sólo se ejecuta con autorización expresa del propietario.
+version = 0.1
+
+[default.global.parameters]
+region = "us-east-1"
+stack_name = "mangavault-lite"
+
+[default.validate.parameters]
+template_file = "template.yaml"
+lint = true
+
+[default.build.parameters]
+template_file = "template.yaml"
+cached = false
+
+[default.deploy.parameters]
+resolve_s3 = true
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+fail_on_empty_changeset = false
+tags = "proyecto=\"mangavault-lite\""
+# CognitoDomainPrefix y AlertEmail los añade deploy.sh (son datos del propietario, no secretos).
+# ReservedConcurrency=0: las cuentas nuevas tienen una cuota de 10 ejecuciones simultáneas y no
+# admiten reservas; cuando AWS la amplíe (Service Quotas), redesplegar con ReservedConcurrency=5.
+parameter_overrides = "ReservedConcurrency=0 MonthlyBudgetUsd=5 StorageLimitBytes=5368709120 LogRetentionDays=14"

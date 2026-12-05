@@ -1,0 +1,6 @@
+pdfjs-dist 6.2.108 (Apache-2.0). Archivos copiados sin modificaciones desde npm.
+MangaVault Lite sólo usa PDF.js para dibujar la PRIMERA página (portada automática).
+Se conservan: pdf.min.mjs, pdf.worker.min.mjs, wasm/ (JPEG 2000, JBIG2 y color ICC, frecuentes
+en escaneos), iccs/ y standard_fonts/ (texto de portadas con fuentes estándar no incrustadas).
+Se eliminaron (Lite): cmaps/ (1,7 MB, sólo texto CJK con fuentes no incrustadas) y los
+*_nowasm_fallback.js (la CSP permite WebAssembly; todos los navegadores admitidos lo tienen).

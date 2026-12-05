@@ -1,0 +1,18 @@
+{
+  "name": "mangavault-lite-backend",
+  "version": "4.7.1-lite",
+  "private": true,
+  "type": "module",
+  "description": "MangaVault Lite API (AWS Lambda function URL). Verifies Cognito JWTs, enforces quota and issues presigned S3 URLs.",
+  "main": "src/handler.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.700.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

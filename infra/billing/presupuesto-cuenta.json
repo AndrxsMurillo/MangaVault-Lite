@@ -1,0 +1,19 @@
+{
+  "BudgetName": "cuenta-coste-bruto-mensual",
+  "BudgetType": "COST",
+  "TimeUnit": "MONTHLY",
+  "BudgetLimit": { "Amount": "5", "Unit": "USD" },
+  "CostTypes": {
+    "IncludeCredit": false,
+    "IncludeRefund": false,
+    "IncludeTax": true,
+    "IncludeSupport": true,
+    "IncludeSubscription": true,
+    "IncludeRecurring": true,
+    "IncludeOtherSubscription": true,
+    "IncludeUpfront": true,
+    "IncludeDiscount": true,
+    "UseBlended": false,
+    "UseAmortized": false
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mangavault-lite",
+  "version": "4.7.1-lite",
+  "private": true,
+  "type": "module",
+  "description": "A lightweight cloud-based digital manga and PDF library management system powered by AWS.",
+  "scripts": {
+    "start:mock-aws": "node tests/mock-aws/server.mjs 8090",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:backend": "cd backend && node --test test/*.test.mjs",
+    "test:infra": "python3 infra/validate_template.py",
+    "test:deps": "python3 tests/check_dependencies.py",
+    "test:e2e": "python3 tests/e2e/run_lite.py",
+    "test:all": "bash tests/run_all.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

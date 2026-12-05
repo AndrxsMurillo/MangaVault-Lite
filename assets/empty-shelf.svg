@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" fill="none">
+  <!-- Estantería vacía con un tomo apoyado: ilustración original, colores de la paleta -->
+  <ellipse cx="150" cy="166" rx="122" ry="8" fill="#15131E"/>
+  <rect x="38" y="150" width="224" height="8" rx="3" fill="#242033"/>
+  <rect x="58" y="62" width="26" height="88" rx="3" fill="#1C1928" stroke="#2E2A3E" stroke-dasharray="4 4"/>
+  <rect x="90" y="48" width="26" height="102" rx="3" fill="#1C1928" stroke="#2E2A3E" stroke-dasharray="4 4"/>
+  <rect x="122" y="70" width="26" height="80" rx="3" fill="#1C1928" stroke="#2E2A3E" stroke-dasharray="4 4"/>
+  <g transform="rotate(-14 214 150)">
+    <rect x="170" y="54" width="62" height="96" rx="5" fill="#8B5CF6"/>
+    <rect x="170" y="54" width="9" height="96" rx="3" fill="#6D45D6"/>
+    <rect x="188" y="74" width="32" height="4" rx="2" fill="#F5F3FF" opacity=".85"/>
+    <rect x="188" y="84" width="22" height="4" rx="2" fill="#C4B5FD"/>
+    <circle cx="204" cy="118" r="10" fill="#C4B5FD" opacity=".9"/>
+  </g>
+  <path d="M236 34l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#C4B5FD"/>
+  <circle cx="60" cy="30" r="3" fill="#8B5CF6"/>
+</svg>

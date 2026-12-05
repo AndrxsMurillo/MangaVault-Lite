@@ -1,0 +1,1 @@
+{ "mode": "not-configured", "_nota": "El despliegue sustituye este archivo por la configuración pública generada con infra/scripts/generate-app-config.mjs (ver docs/DEPLOYMENT.md)." }

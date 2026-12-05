@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  node:
+    name: Node tests (frontend unit + backend)
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Frontend unit tests
+        run: node --test tests/unit/*.test.mjs
+      - name: Backend tests (S3/Cognito fakes, no AWS)
+        working-directory: backend
+        run: node --test test/*.test.mjs
+
+  static:
+    name: Static checks (template, dependencies, compatibility)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PyYAML
+        run: pip install pyyaml
+      - name: Validate SAM template (static, no AWS)
+        run: python3 infra/validate_template.py
+      - name: Unused code and dependency check
+        run: python3 tests/check_dependencies.py
+      - name: Browser compatibility (static)
+        run: python3 tests/compat/check_compat.py
